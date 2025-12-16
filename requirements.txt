@@ -1,0 +1,11 @@
+aiogram==2.24
+numpy
+scikit-image
+matplotlib
+numba
+pillow
+psutil
+pandas
+torch
+torchvision
+transformers
